@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Magic Cut — hair salon à Luxembourg, Luxembourg. Contactez-nous dès aujourd'hui.">
+  <title>Magic Cut — Luxembourg</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #1A73E8;
+      --dark:    #212121;
+      --light:   #f8f9fa;
+      --accent:  #fbbc04;
+    }
+    body { font-family: 'Segoe UI', Arial, sans-serif; color: var(--dark); background: var(--light); }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, #0d47a1 100%);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; margin-bottom: 12px; }
+    .hero p  { font-size: 1.2rem; opacity: .88; max-width: 600px; margin: 0 auto 28px; }
+    .btn {
+      display: inline-block; padding: 14px 36px; border-radius: 40px;
+      background: var(--accent); color: var(--dark); font-weight: 700;
+      font-size: 1.05rem; text-decoration: none; transition: transform .15s;
+    }
+    .btn:hover { transform: scale(1.04); }
+
+    /* ABOUT */
+    section { padding: 64px 20px; max-width: 900px; margin: 0 auto; }
+    h2 { font-size: 1.8rem; margin-bottom: 16px; color: var(--primary); }
+    p  { line-height: 1.7; color: #444; margin-bottom: 12px; }
+
+    /* INFO CARDS */
+    .cards { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 32px; }
+    .card {
+      flex: 1 1 200px; background: #fff; border-radius: 12px;
+      padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,.08); text-align: center;
+    }
+    .card .icon { font-size: 2.2rem; margin-bottom: 10px; }
+    .card strong { display: block; font-size: 1.05rem; margin-bottom: 6px; }
+
+    /* CONTACT */
+    .contact { background: var(--primary); color: #fff; padding: 60px 20px; text-align: center; }
+    .contact h2 { color: #fff; margin-bottom: 16px; }
+    .contact a  { color: var(--accent); font-weight: 700; text-decoration: none; }
+
+    /* FOOTER */
+    footer { text-align: center; padding: 24px; font-size: .8rem; color: #888; }
+    .demo-badge {
+      position: fixed; top: 12px; right: 12px;
+      background: #dc3545; color: #fff;
+      padding: 6px 14px; border-radius: 20px; font-size: .78rem; font-weight: 700;
+      z-index: 999; box-shadow: 0 2px 8px rgba(0,0,0,.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-badge">DEMO — LuxLeads AI</div>
+
+  <div class="hero">
+    <h1>Magic Cut</h1>
+    <p>Votre hair salon de confiance à Luxembourg</p>
+    <a class="btn" href="tel:691 500 399">📞 Appeler maintenant</a>
+  </div>
+
+  <section>
+    <h2>À propos de nous</h2>
+    <p>Magic Cut est un(e) hair salon établi(e) à Luxembourg, Luxembourg. Nous vous proposons des services de qualité et un accueil chaleureux. N'hésitez pas à nous contacter pour plus d'informations.</p>
+    <p>Situé(e) à <strong>Luxembourg, Luxembourg</strong>, nous vous accueillons avec plaisir
+       selon nos horaires.</p>
+
+    <div class="cards">
+      <div class="card"><div class="icon">📞</div><strong>Téléphone</strong><span>691 500 399</span></div>
+      <div class="card"><div class="icon">📍</div><strong>Adresse</strong><span>61 Av. de la Liberté, 1931 Gare Luxembourg</span></div>
+      <div class="card"><div class="icon">⭐</div><strong>Note Google</strong><span>4.2/5 (234 avis)</span></div>
+      <div class="card">
+        <div class="icon">🇱🇺</div>
+        <strong>Luxembourg</strong>
+        <span>Luxembourg</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact">
+    <h2>Nous contacter</h2>
+    <p>Appelez-nous : <a href="tel:691 500 399">691 500 399</a></p>
+    <p style="margin-top:16px;">
+      <a href="https://maps.google.com/?cid=2358312532572096372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank">📍 Voir sur Google Maps</a>
+    </p>
+  </div>
+
+  <footer>
+    Site créé par <strong>LuxLeads AI</strong> · Démo uniquement ·
+    2026 — Magic Cut
+  </footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+﻿Nome,Categoria,Cidade,Código Postal,Morada,Telefone,Website,Tem Website,HTTPS,Tempo Resposta (ms),HTTP Code,Title,Meta Description,H1,SEO Score,Problemas SEO,Facebook,Instagram,TikTok,LinkedIn,Rating,Nº Avaliações,Lead Score,Lead Stars,Google Maps,Latitude,Longitude,Horário,Estado,Notas
+Empresa 1,,Luxembourg,,,+352 000 001,,Não,Não,0,,,,,100,Sem website,,,,,3.6,10,110,★★★★★,,,,,por contactar,
+Empresa 2,,Luxembourg,,,+352 000 002,,Não,Não,0,,,,,100,Sem website,https://fb.com/empresa2,,,,3.7,20,105,★★★★★,,,,,por contactar,
+Empresa 3,,Luxembourg,,,+352 000 003,,Não,Não,0,,,,,100,Sem website,,,,,3.8,30,110,★★★★★,,,,,por contactar,
+Empresa 4,,Luxembourg,,,+352 000 004,https://empresa4.lu,Sim,Sim,800,,Empresa 4,Desc,H1 4,0,,https://fb.com/empresa4,,,,3.9,40,5,★☆☆☆☆,,,,,por contactar,
+Empresa 5,,Luxembourg,,,+352 000 005,https://empresa5.lu,Sim,Sim,800,,Empresa 5,Desc,H1 5,0,,,,,,4.0,50,20,★☆☆☆☆,,,,,por contactar,
+Empresa 6,,Luxembourg,,,+352 000 006,https://empresa6.lu,Sim,Sim,800,,Empresa 6,Desc,H1 6,0,,https://fb.com/empresa6,,,,4.1,60,20,★☆☆☆☆,,,,,por contactar,
+Empresa 7,,Luxembourg,,,+352 000 007,https://empresa7.lu,Sim,Sim,800,,Empresa 7,Desc,H1 7,0,,,,,,4.2,70,25,★☆☆☆☆,,,,,por contactar,
+Empresa 8,,Luxembourg,,,+352 000 008,https://empresa8.lu,Sim,Sim,800,,Empresa 8,Desc,H1 8,0,,https://fb.com/empresa8,,,,4.3,80,20,★☆☆☆☆,,,,,por contactar,

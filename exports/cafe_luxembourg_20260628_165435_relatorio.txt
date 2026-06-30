@@ -1,0 +1,61 @@
+============================================================
+LUXLEADS AI — RELATÓRIO DE PROSPECÇÃO
+============================================================
+Data:       28/06/2026 16:54
+Categoria:  cafe
+Cidade:     Luxembourg
+Total:      20 empresas
+Sem site:   4 (20%)
+
+------------------------------------------------------------
+TOP 10 LEADS POR OPORTUNIDADE
+------------------------------------------------------------
+ 1. ★★★★★ Café Bora
+    Telefone: —
+    Score: 125 | Sem website
+    Maps: https://maps.google.com/?cid=2223875811201130428&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 2. ★★★★★ Cafe Brunch La Vie
+    Telefone: 26 52 39 92
+    Score: 125 | Sem website
+    Maps: https://maps.google.com/?cid=17411366965889944044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 3. ★★★★★ Caffè Fiorio - Luxembourg
+    Telefone: 26 12 37 39
+    Score: 125 | Sem website
+    Maps: https://maps.google.com/?cid=7722246830791646234&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 4. ★★★★★ Petit Bohème
+    Telefone: 27 87 21 51
+    Score: 115 | Sem website
+    Maps: https://maps.google.com/?cid=3632903363592920518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 5. ★★★☆☆ Lloyd Coffee Eatery - Brunch Luxembourg
+    Telefone: 27 91 69 39
+    Score: 65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=15199047656875371080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 6. ★★★☆☆ Konrad Café & Bar
+    Telefone: 26 20 18 94
+    Score: 65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=3434265971640548980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 7. ★★★☆☆ Nuuk
+    Telefone: 26 20 08 04
+    Score: 65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=5334049916596452983&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 8. ★★★☆☆ Do for Love
+    Telefone: —
+    Score: 65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=9904067415103552457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 9. ★★★☆☆ Bloom
+    Telefone: 28 99 80 20
+    Score: 65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=10485512499724418065&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+10. ★★★☆☆ Intense Coffee
+    Telefone: —
+    Score: 65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=9168227066639805421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA

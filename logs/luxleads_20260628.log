@@ -1,0 +1,69 @@
+2026-06-28 16:09:16,663 | DEBUG    | database | Base de dados inicializada: C:\Users\junior\AppData\Local\Temp\tmphc7ckvm9.db
+2026-06-28 16:14:39,533 | INFO     | csv_export | CSV exportado: [bold]teste.csv[/bold] (8 leads)
+2026-06-28 16:14:40,033 | INFO     | excel_export | Excel exportado: [bold]teste.xlsx[/bold] (8 total | 3 sem site | 3 top)
+2026-06-28 16:54:05,706 | DEBUG    | database | Base de dados inicializada: C:\Users\junior\.agents\luxleads-ai\data\luxleads.db
+2026-06-28 16:54:32,783 | DEBUG    | database | Base de dados inicializada: C:\Users\junior\.agents\luxleads-ai\data\luxleads.db
+2026-06-28 16:54:32,847 | INFO     | google_places | Pesquisa: [bold]cafe in Luxembourg, Luxembourg[/bold]  (máx: 20)
+2026-06-28 16:54:34,743 | DEBUG    | google_places |   Página 1: 20 resultados, 20 novos
+2026-06-28 16:54:34,744 | INFO     | google_places | Total recolhido: [bold]20[/bold] empresas
+2026-06-28 16:54:34,751 | INFO     | seo_checker | A calcular SEO score de [bold]20[/bold] leads...
+2026-06-28 16:54:34,756 | DEBUG    | seo_checker |   Lloyd Coffee Eatery - Brunch Luxembourg | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,757 | DEBUG    | seo_checker |   Konrad Café & Bar | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,757 | DEBUG    | seo_checker |   Nuuk | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,757 | DEBUG    | seo_checker |   Café Bora | score=100 | Sem website
+2026-06-28 16:54:34,758 | DEBUG    | seo_checker |   Do for Love | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,758 | DEBUG    | seo_checker |   Bloom | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,758 | DEBUG    | seo_checker |   Intense Coffee | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,758 | DEBUG    | seo_checker |   Cafe Brunch La Vie | score=100 | Sem website
+2026-06-28 16:54:34,758 | DEBUG    | seo_checker |   Kontur Cafe day Bar | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,759 | DEBUG    | seo_checker |   Cereal Lovers | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,759 | DEBUG    | seo_checker |   FLORENCE SPECIALTY COFFEE | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,759 | DEBUG    | seo_checker |   Café des Tramways | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,759 | DEBUG    | seo_checker |   Grand Café | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,759 | DEBUG    | seo_checker |   Caffè Fiorio - Luxembourg | score=100 | Sem website
+2026-06-28 16:54:34,759 | DEBUG    | seo_checker |   Feierboun Coffeeroasters - Specialty Coffee Shop | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,760 | DEBUG    | seo_checker |   Petit Bohème | score=100 | Sem website
+2026-06-28 16:54:34,760 | DEBUG    | seo_checker |   GLYKÓ | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,760 | DEBUG    | seo_checker |   Holy Ghost Garden | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,760 | DEBUG    | seo_checker |   Häerz | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:34,760 | DEBUG    | seo_checker |   The Coffee Capucins | score=65 | Site offline ou erro (?), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:54:35,310 | INFO     | database | [bold]20[/bold] leads guardados na base de dados.
+2026-06-28 16:54:36,021 | INFO     | excel_export | Excel exportado: [bold]cafe_luxembourg_20260628_165435.xlsx[/bold] (20 total | 4 sem site | 4 top)
+2026-06-28 16:54:36,031 | INFO     | ai_report | Relatório TXT: [bold]cafe_luxembourg_20260628_165435_relatorio.txt[/bold]
+2026-06-28 16:54:53,998 | DEBUG    | database | Base de dados inicializada: C:\Users\junior\.agents\luxleads-ai\data\luxleads.db
+2026-06-28 16:54:54,028 | INFO     | google_places | Pesquisa: [bold]barber_shop in Luxembourg, Luxembourg[/bold]  (máx: 15)
+2026-06-28 16:54:55,453 | DEBUG    | google_places |   Página 1: 15 resultados, 15 novos
+2026-06-28 16:54:55,453 | INFO     | google_places | Total recolhido: [bold]15[/bold] empresas
+2026-06-28 16:54:55,458 | INFO     | website_checker | A verificar websites de [bold]13[/bold] empresas...
+2026-06-28 16:54:56,782 | DEBUG    | website_checker |   ✅ Jack's Barbershop → 1032.5ms
+2026-06-28 16:54:57,321 | DEBUG    | website_checker |   ✅ Barber Stop Zone Luxembourg → 340.7ms
+2026-06-28 16:54:57,785 | DEBUG    | website_checker |   ✅ Prince Coiffure Barbier Luxembourg → 327.1ms
+2026-06-28 16:54:58,543 | DEBUG    | website_checker |   ✅ THE BARBER SQUAD LUXEMBOURG → 571.3ms
+2026-06-28 16:54:59,134 | DEBUG    | website_checker |   ✅ M&A barbershop → 439.8ms
+2026-06-28 16:54:59,167 | DEBUG    | website_checker | Erro ao analisar http://s-beautybarber.lu/: [Errno 11001] getaddrinfo failed
+2026-06-28 16:54:59,167 | DEBUG    | website_checker |   ❌ S. Beauty Barber Shop SARL → —
+2026-06-28 16:54:59,716 | DEBUG    | website_checker |   ✅ Lux Barber Shop Bascharage → 365.9ms
+2026-06-28 16:54:59,763 | DEBUG    | website_checker | Erro ao analisar http://www.barberstation.lu/: [Errno 11001] getaddrinfo failed
+2026-06-28 16:54:59,763 | DEBUG    | website_checker |   ❌ Barber Station → —
+2026-06-28 16:55:00,186 | DEBUG    | website_checker |   ✅ Adikt Barber Belval → 268.3ms
+2026-06-28 16:55:00,582 | DEBUG    | website_checker |   ✅ 9th Street Barber Shop → 257.7ms
+2026-06-28 16:55:00,980 | DEBUG    | website_checker |   ✅ BarberTime Luxembourg-Gare → 223.7ms
+2026-06-28 16:55:01,421 | DEBUG    | website_checker |   ✅ Seven Barber shop → 314.2ms
+2026-06-28 16:55:02,023 | DEBUG    | website_checker |   ✅ Shopping Center Cloche d'Or → 474.2ms
+2026-06-28 16:55:02,023 | INFO     | seo_checker | A calcular SEO score de [bold]15[/bold] leads...
+2026-06-28 16:55:02,025 | DEBUG    | seo_checker |   Jack's Barbershop | score=10 | Sem H1
+2026-06-28 16:55:02,025 | DEBUG    | seo_checker |   Prince Coiffure Barbier Luxembourg | score=10 | Sem H1
+2026-06-28 16:55:02,025 | DEBUG    | seo_checker |   S. Beauty Barber Shop SARL | score=65 | Site offline ou erro ([Errno 11001] getaddrinfo failed), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:55:02,025 | DEBUG    | seo_checker |   Lux Barber Shop Bascharage | score=10 | Sem meta description
+2026-06-28 16:55:02,025 | DEBUG    | seo_checker |   Peppe Parola Coiffeur & Barbier | score=100 | Sem website
+2026-06-28 16:55:02,025 | DEBUG    | seo_checker |   Barber Station | score=65 | Site offline ou erro ([Errno 11001] getaddrinfo failed), Sem HTTPS, Sem title, Sem meta description, Sem H1
+2026-06-28 16:55:02,025 | DEBUG    | seo_checker |   Adikt Barber Belval | score=10 | Sem H1
+2026-06-28 16:55:02,026 | DEBUG    | seo_checker |   Magic Cut | score=100 | Sem website
+2026-06-28 16:55:02,026 | DEBUG    | seo_checker |   Shopping Center Cloche d'Or | score=10 | Sem meta description
+2026-06-28 16:55:02,334 | INFO     | database | [bold]15[/bold] leads guardados na base de dados.
+2026-06-28 16:55:02,748 | INFO     | excel_export | Excel exportado: [bold]barber_shop_luxembourg_20260628_165502.xlsx[/bold] (15 total | 2 sem site | 2 top)
+2026-06-28 16:55:02,752 | INFO     | website_generator | A gerar 2 demos HTML...
+2026-06-28 16:55:02,757 | INFO     | website_generator | Demo gerada: [bold]demo_peppe_parola_coiffeur_barbier.html[/bold]
+2026-06-28 16:55:02,762 | INFO     | website_generator | Demo gerada: [bold]demo_magic_cut.html[/bold]
+2026-06-28 16:55:02,767 | INFO     | ai_report | Relatório TXT: [bold]barber_shop_luxembourg_20260628_165502_relatorio.txt[/bold]
+2026-06-28 16:55:14,117 | DEBUG    | database | Base de dados inicializada: C:\Users\junior\.agents\luxleads-ai\data\luxleads.db

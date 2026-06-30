@@ -1,0 +1,61 @@
+============================================================
+LUXLEADS AI — RELATÓRIO DE PROSPECÇÃO
+============================================================
+Data:       28/06/2026 16:55
+Categoria:  barber_shop
+Cidade:     Luxembourg
+Total:      15 empresas
+Sem site:   2 (13%)
+
+------------------------------------------------------------
+TOP 10 LEADS POR OPORTUNIDADE
+------------------------------------------------------------
+ 1. ★★★★★ Peppe Parola Coiffeur & Barbier
+    Telefone: 29 88 05
+    Score: 125 | Sem website
+    Maps: https://maps.google.com/?cid=2536852463528039829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 2. ★★★★★ Magic Cut
+    Telefone: 691 500 399
+    Score: 125 | Sem website
+    Maps: https://maps.google.com/?cid=2358312532572096372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 3. ★★★☆☆ S. Beauty Barber Shop SARL
+    Telefone: 691 893 813
+    Score: 65 | Site offline ou erro ([Errno 11001] getaddrinfo failed), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=10869730036362207071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 4. ★★★☆☆ Barber Station
+    Telefone: 691 901 851
+    Score: 65 | Site offline ou erro ([Errno 11001] getaddrinfo failed), Sem HTTPS, Sem title, Sem meta description, Sem H1
+    Maps: https://maps.google.com/?cid=1172432792086643466&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 5. ★★☆☆☆ Jack's Barbershop
+    Telefone: 28 99 14 27
+    Score: 35 | Sem H1
+    Maps: https://maps.google.com/?cid=1325218504376734442&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 6. ★★☆☆☆ Prince Coiffure Barbier Luxembourg
+    Telefone: 28 99 53 09
+    Score: 35 | Sem H1
+    Maps: https://maps.google.com/?cid=9970504651402656185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 7. ★★☆☆☆ Adikt Barber Belval
+    Telefone: 26 54 01 83
+    Score: 35 | Sem H1
+    Maps: https://maps.google.com/?cid=11915748027684733259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 8. ★★☆☆☆ Shopping Center Cloche d'Or
+    Telefone: 27 04 53 53
+    Score: 35 | Sem meta description
+    Maps: https://maps.google.com/?cid=2531022356151550198&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+ 9. ★★☆☆☆ Lux Barber Shop Bascharage
+    Telefone: 691 472 747
+    Score: 30 | Sem meta description
+    Maps: https://maps.google.com/?cid=14492485842057901275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+
+10. ★☆☆☆☆ Barber Stop Zone Luxembourg
+    Telefone: 26 26 22 20
+    Score: 25 | OK
+    Maps: https://maps.google.com/?cid=7714723777696010146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
